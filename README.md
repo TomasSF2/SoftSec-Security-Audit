@@ -1,6 +1,7 @@
 # Expense Reimbursement Platform
 
 Final Grade: 18.2
+
 **SoftSec 2025/2026 — Assignment 1, Phase 2 (vulnerable application)**
 
 A REST API where employees submit expense reimbursement requests, managers approve within their department, and finance admins manage the platform globally. Built with Node.js, Express, SQLite (better-sqlite3), JWT, and bcryptjs.
