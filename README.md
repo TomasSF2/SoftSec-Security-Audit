@@ -1,6 +1,6 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/oKTHZVXJ)
 # Expense Reimbursement Platform
 
+Final Grade: 18.2
 **SoftSec 2025/2026 — Assignment 1, Phase 2 (vulnerable application)**
 
 A REST API where employees submit expense reimbursement requests, managers approve within their department, and finance admins manage the platform globally. Built with Node.js, Express, SQLite (better-sqlite3), JWT, and bcryptjs.
